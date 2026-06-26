@@ -1,0 +1,5 @@
+# Recon Sniper LITE - minimalne zaleznosci
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+groq>=0.11.0
+pydantic>=2.7.0
